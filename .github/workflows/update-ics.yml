@@ -14,7 +14,7 @@ jobs:
     steps:
       - name: Check out
         # zizmor: ignore[artipacked] needed for git push
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@v7.0.1
 
       - name: Install jq
         shell: bash
