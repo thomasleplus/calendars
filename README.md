@@ -1,5 +1,7 @@
 # Calendars
 
+[![Update iCal files](https://github.com/thomasleplus/calendars/actions/workflows/update-ics.yml/badge.svg?branch=main)](https://github.com/thomasleplus/calendars/actions?query=workflow:"Update%20iCal%20files"+branch:main)
+
 ## [cerclesdelaforme.ics](cerclesdelaforme.ics)
 
 This iCalendar is a sample.
