@@ -1,0 +1,4 @@
+[codespell]
+# The iCal files are generated from French class names (e.g. "Pointes",
+# "CAF"), which codespell's English dictionary flags as false positives.
+skip = *.ics
